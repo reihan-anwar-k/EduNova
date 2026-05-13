@@ -1,0 +1,135 @@
+.anta-regular {
+  font-family: "Anta", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Anta", Georgia;
+}
+
+.login-page-container{
+    background-color: #14013d;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-logo{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.login-page-title{
+    text-align: center;
+    padding: 20px;
+}
+
+.login-page-sign-in{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #0dc6b4;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.sign-in-label{
+    color: #09e9e1;
+}
+
+#sign-in-btn{
+    border: 2px solid aquamarine;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #30bbbb, #13b8b8);
+    padding: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.login-page-sign-in input{
+    padding: 20px;
+    border: 2px solid #16a8b5;
+    border-radius: 5px;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.login-page-sign-in input::placeholder{
+    font-size: 20px;
+    color: #aa9e9e;
+}
+
+.login-page-sign-in p{
+    text-align: center;
+}
+
+#sign-in-register{
+    color: #00bbff;
+    cursor: pointer;
+}
+
+#sign-in-register:hover{
+    color: #068dbe;
+}
+
+.role-container{
+    display: flex;
+    gap: 10px;
+}
+
+.role-btn{
+    background: transparent;
+    color: white;
+    border: 2px solid aquamarine;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+    max-width: 200px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.role-btn.active{
+    background-color: aqua;
+    color: black;
+}
+
+.password-container{
+    position: relative;
+    width: 100%;
+}
+
+.password-container input{
+    width: 100%;
+    padding-right: 40px;
+    box-sizing: border-box;
+}
+
+.eye-icon,
+.eye-btn{
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: gray;
+}
+
+.login-page-sign-in form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

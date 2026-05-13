@@ -1,0 +1,146 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "teacher",
+      "email": "teacher@gmail.com",
+      "password": "teacher@123",
+      "role": "teacher"
+    },
+    {
+      "name": "John Wick",
+      "role": "teacher",
+      "email": "johnwick@email.com",
+      "id": "X9ZD_u84_d4"
+    },
+    {
+      "name": "Chris Hemsworth",
+      "role": "teacher",
+      "email": "chrishemsworth@gmail.com",
+      "id": "gfwkJ9KY0_4"
+    },
+    {
+      "name": "John Wick Russia",
+      "role": "teacher",
+      "email": "jwrussia@gmail.com",
+      "password": "12345678",
+      "id": "ktF6mDtMlc0"
+    },
+    {
+      "name": "REIHAN ANWAR K",
+      "role": "teacher",
+      "email": "reihan@gmail.com",
+      "password": "reihananwark",
+      "status": "active",
+      "id": "6FilGt2bRmY"
+    },
+    {
+      "name": "REIHAN ANWAR K",
+      "role": "Teacher",
+      "email": "reihan@gmail.com",
+      "password": "12345678",
+      "status": "active",
+      "id": "uUYn6Rb6m9s"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Chloe Bennett",
+      "email": "chloebennett@gmail.com",
+      "course": "BCA",
+      "year": "4",
+      "status": "active",
+      "phone": 5551000001
+    },
+    {
+      "id": "2",
+      "name": "Olivia Carter",
+      "email": "oliviacarter@gmail.com",
+      "course": "BCA",
+      "year": 4,
+      "status": "active",
+      "phone": 5551000002
+    },
+    {
+      "id": "3",
+      "name": "Emily Johnson",
+      "email": "emilyjohnson@gmail.com",
+      "course": "BBA",
+      "year": 4,
+      "status": "active",
+      "phone": 5551000003
+    },
+    {
+      "id": "4",
+      "name": "Grace Mitchell",
+      "email": "gracemitchell@gmail.com",
+      "course": "BBA",
+      "year": 4,
+      "status": "active",
+      "phone": 5551000004
+    },
+    {
+      "id": "5",
+      "name": "Ava Peterson",
+      "email": "avapeterson@gmail.com",
+      "course": "BCA",
+      "year": 3,
+      "status": "active",
+      "phone": 5551000005
+    },
+    {
+      "id": "6",
+      "name": "Ethan Miller",
+      "email": "ethanmiller@gmail.com",
+      "course": "BCA",
+      "year": 3,
+      "status": "blocked",
+      "phone": 5551000006
+    },
+    {
+      "id": "7",
+      "name": "Jack Wilson",
+      "email": "jackwilson@gmail.com",
+      "course": "BCom",
+      "year": 2,
+      "status": "blocked",
+      "phone": 5551000007
+    },
+    {
+      "id": "8",
+      "name": "Oliver Thompson",
+      "email": "oliverthompson@gmail.com",
+      "course": "BBA",
+      "year": 2,
+      "status": "active",
+      "phone": 5551000008
+    },
+    {
+      "id": "9",
+      "name": "Liam Parker",
+      "email": "liamparker@gmail.com",
+      "course": "BBA",
+      "year": 1,
+      "status": "active",
+      "phone": 5551000009
+    },
+    {
+      "id": "10",
+      "name": "Lucas Turner",
+      "email": "lucasturner@gmail.com",
+      "course": "BCom",
+      "year": 1,
+      "status": "active",
+      "phone": 5551000010
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
