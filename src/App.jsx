@@ -7,7 +7,7 @@ import MainPage from "./pages/MainPage";
 function App() {
     return(
         <div>
-            <BrowserRouter>
+            <BrowserRouter basename="/EduNova">
                 <Routes>
                     <Route path="/" element={<LoginPage />} />
                     <Route path="/register" element={<RegisterPage />} />
